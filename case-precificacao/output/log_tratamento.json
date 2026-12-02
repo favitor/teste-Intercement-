@@ -1,0 +1,19 @@
+{
+  "sf_linhas_lidas": 1048575,
+  "sf_linhas_em_branco_descartadas": 1025349,
+  "sf_linhas_chave_incompleta_descartadas": 7,
+  "sf_linhas_sem_chave_descartadas": 1025356,
+  "sf_linhas_validas": 23219,
+  "sf_validas_antes_dedup": 23219,
+  "sf_duplicatas_exatas_removidas": 43,
+  "sf_chaves_divergentes_resolvidas": 8,
+  "sf_chaves_unicas": 23168,
+  "cot_linhas": 4354,
+  "cot_com_correspondencia": 4264,
+  "cot_sem_correspondencia": 90,
+  "janela_incompleta_linhas": 2848,
+  "periodo": [
+    "2026-06-01",
+    "2026-07-13"
+  ]
+}
